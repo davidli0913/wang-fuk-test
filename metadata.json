@@ -1,0 +1,5 @@
+{
+  "name": "Wang Fuk Court Fire Visualization",
+  "description": "An interactive simulation of the 5-alarm fire incident at Wang Fuk Court, Tai Po, visualizing the spread of fire across the estate blocks.",
+  "requestFramePermissions": []
+}
